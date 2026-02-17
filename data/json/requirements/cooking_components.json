@@ -62,7 +62,12 @@
     "id": "any_peanutbutter",
     "type": "requirement",
     "//": "Peanut butter of all types and other peanut butter substitutes",
-    "components": [ [ [ "peanutbutter", 1 ], [ "spread_peanutbutter", 1 ] ] ]
+    "components": [
+      [
+        [ "peanutbutter", 1 ],
+        [ "spread_peanutbutter", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_nut",
@@ -170,7 +175,13 @@
     "type": "requirement",
     "//": "All of the different invertebrate eggs",
     "components": [
-      [ [ "eggs_insect", 1, "LIST" ], [ "eggs_spider", 4, "LIST" ], [ "egg_worm", 1 ], [ "egg_snail", 4 ], [ "egg_slug", 4 ] ]
+      [
+        [ "eggs_insect", 1, "LIST" ],
+        [ "eggs_spider", 4, "LIST" ],
+        [ "egg_worm", 1 ],
+        [ "egg_snail", 4 ],
+        [ "egg_slug", 4 ]
+      ]
     ]
   },
   {
@@ -285,13 +296,25 @@
     "id": "eggs_any_shape",
     "type": "requirement",
     "//": "When we only need the nutrition of eggs and don't care about their shape. About 0.05L ",
-    "components": [ [ [ "eggs_bird", 1, "LIST" ], [ "rehydrated_eggs", 1 ], [ "eggs_reptile", 1, "LIST" ] ] ]
+    "components": [
+      [
+        [ "eggs_bird", 1, "LIST" ],
+        [ "rehydrated_eggs", 1 ],
+        [ "eggs_reptile", 1, "LIST" ]
+      ]
+    ]
   },
   {
     "id": "milk_standard",
     "type": "requirement",
     "//": "Pasteurized milk, including reconstituted",
-    "components": [ [ [ "milk", 1 ], [ "milk_reconstituted", 1 ], [ "milk_UHT", 1 ] ] ]
+    "components": [
+      [
+        [ "milk", 1 ],
+        [ "milk_reconstituted", 1 ],
+        [ "milk_UHT", 1 ]
+      ]
+    ]
   },
   {
     "id": "cheese_standard",
@@ -314,37 +337,72 @@
     "id": "lf_milk_standard",
     "type": "requirement",
     "//": "Any kind of lactose-free plant-based milk. Not for use in fermentation recipes.",
-    "components": [ [ [ "soy_milk", 1 ], [ "almond_milk", 1 ], [ "oat_milk", 1 ], [ "hazelnut_milk", 1 ], [ "walnut_milk", 1 ] ] ]
+    "components": [
+      [
+        [ "soy_milk", 1 ],
+        [ "almond_milk", 1 ],
+        [ "oat_milk", 1 ],
+        [ "hazelnut_milk", 1 ],
+        [ "walnut_milk", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_frosting",
     "type": "requirement",
     "//": "Frosting for cakes and treats",
-    "components": [ [ [ "buttercream", 2 ], [ "milk_cream_whipped", 2 ] ] ]
+    "components": [
+      [
+        [ "buttercream", 2 ],
+        [ "milk_cream_whipped", 2 ]
+      ]
+    ]
   },
   {
     "id": "any_butter",
     "type": "requirement",
     "//": "Butter of all types and other future butter substitutes",
-    "components": [ [ [ "raw_butter", 1 ], [ "butter", 1 ], [ "ghee", 1 ] ] ]
+    "components": [
+      [
+        [ "raw_butter", 1 ],
+        [ "butter", 1 ],
+        [ "ghee", 1 ]
+      ]
+    ]
   },
   {
     "id": "milk_standard_raw",
     "type": "requirement",
     "//": "Equivalent to milk_standard, with addition of raw milk for recipes using a heat source to kill microbes",
-    "components": [ [ [ "milk_standard", 1, "LIST" ], [ "milk_raw", 1 ] ] ]
+    "components": [
+      [
+        [ "milk_standard", 1, "LIST" ],
+        [ "milk_raw", 1 ]
+      ]
+    ]
   },
   {
     "id": "milk_standard_raw_fresh",
     "type": "requirement",
     "//": "Equivalent to milk_standard_raw, but without milk_reconstituted",
-    "components": [ [ [ "milk", 1 ], [ "milk_UHT", 1 ], [ "milk_raw", 1 ] ] ]
+    "components": [
+      [
+        [ "milk", 1 ],
+        [ "milk_UHT", 1 ],
+        [ "milk_raw", 1 ]
+      ]
+    ]
   },
   {
     "id": "sugar_powdered",
     "type": "requirement",
     "//": "  Only powdered sugar",
-    "components": [ [ [ "sugar", 1 ], [ "artificial_sweetener", 1 ] ] ]
+    "components": [
+      [
+        [ "sugar", 1 ],
+        [ "artificial_sweetener", 1 ]
+      ]
+    ]
   },
   {
     "id": "sugar_standard",
@@ -418,7 +476,12 @@
     "id": "hard_liquor",
     "type": "requirement",
     "//": "Hard liquor - necessarily comestible and high proof, not necessarily high quality. 7 portions per 250ml",
-    "components": [ [ [ "hard_liquor_unmixed", 1, "LIST" ], [ "mixed_alcohol_strong", 1 ] ] ]
+    "components": [
+      [
+        [ "hard_liquor_unmixed", 1, "LIST" ],
+        [ "mixed_alcohol_strong", 1 ]
+      ]
+    ]
   },
   {
     "id": "cheap_wine",
@@ -457,13 +520,23 @@
     "id": "hard_liquor_chem",
     "type": "requirement",
     "//": "Hard liquor and ethanol - Must be diluted. Added for ease of use",
-    "components": [ [ [ "hard_liquor", 7, "LIST" ], [ "chem_ethanol", 125 ] ] ]
+    "components": [
+      [
+        [ "hard_liquor", 7, "LIST" ],
+        [ "chem_ethanol", 125 ]
+      ]
+    ]
   },
   {
     "id": "hard_liquor_toxic",
     "type": "requirement",
     "//": "Hard liquor, ethanol, and denaturalized alcohol - Do not use in comestibles",
-    "components": [ [ [ "hard_liquor_chem", 1, "LIST" ], [ "denat_alcohol", 125 ] ] ]
+    "components": [
+      [
+        [ "hard_liquor_chem", 1, "LIST" ],
+        [ "denat_alcohol", 125 ]
+      ]
+    ]
   },
   {
     "id": "meat_offal",
@@ -487,13 +560,26 @@
     "id": "meat_red_raw_steak",
     "type": "requirement",
     "//": "A whole slab of raw, red meat.  Substitutes pork and beef, but not chicken, in common recipes.",
-    "components": [ [ [ "meat", 1 ], [ "mutant_meat", 1 ], [ "human_flesh", 1 ], [ "mutant_human_flesh", 1 ], [ "demihuman_flesh", 1 ] ] ]
+    "components": [
+      [
+        [ "meat", 1 ],
+        [ "mutant_meat", 1 ],
+        [ "human_flesh", 1 ],
+        [ "mutant_human_flesh", 1 ],
+        [ "demihuman_flesh", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_raw_steak",
     "type": "requirement",
     "//": "An unbroken slab of raw meat including poultry.  For when scraps aren't good enough.",
-    "components": [ [ [ "meat_red_raw_steak", 1, "LIST" ], [ "poultry", 1 ] ] ]
+    "components": [
+      [
+        [ "meat_red_raw_steak", 1, "LIST" ],
+        [ "poultry", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_red_raw",
@@ -518,48 +604,100 @@
     "id": "meat_red",
     "type": "requirement",
     "//": "Anything you might consider raw 'red' meat.  About 250mL of meat.",
-    "components": [ [ [ "meat_red_raw", 1, "LIST" ], [ "rehydrated_meat", 1 ], [ "meat_canned", 1 ] ] ]
+    "components": [
+      [
+        [ "meat_red_raw", 1, "LIST" ],
+        [ "rehydrated_meat", 1 ],
+        [ "meat_canned", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_lung",
     "type": "requirement",
     "//": "Anything you might consider raw lung.  About 250mL of lungs.",
-    "components": [ [ [ "lung", 1 ], [ "human_lung", 1 ], [ "demihuman_lung", 1 ], [ "mutant_bug_lungs", 1 ], [ "mutant_lung", 1 ] ] ]
+    "components": [
+      [
+        [ "lung", 1 ],
+        [ "human_lung", 1 ],
+        [ "demihuman_lung", 1 ],
+        [ "mutant_bug_lungs", 1 ],
+        [ "mutant_lung", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_heart",
     "type": "requirement",
     "components": [
-      [ [ "heart", 1 ], [ "human_heart", 1 ], [ "demihuman_heart", 1 ], [ "mutant_heart", 1 ], [ "mutant_human_heart", 1 ] ]
+      [
+        [ "heart", 1 ],
+        [ "human_heart", 1 ],
+        [ "demihuman_heart", 1 ],
+        [ "mutant_heart", 1 ],
+        [ "mutant_human_heart", 1 ]
+      ]
     ]
   },
   {
     "id": "meat_liver",
     "type": "requirement",
-    "components": [ [ [ "liver", 1 ], [ "human_liver", 1 ], [ "demihuman_liver", 1 ], [ "canned_liver", 1 ], [ "mutant_liver", 1 ] ] ]
+    "components": [
+      [
+        [ "liver", 1 ],
+        [ "human_liver", 1 ],
+        [ "demihuman_liver", 1 ],
+        [ "canned_liver", 1 ],
+        [ "mutant_liver", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_kidney",
     "type": "requirement",
-    "components": [ [ [ "kidney", 1 ], [ "human_kidney", 1 ], [ "demihuman_kidney", 1 ], [ "mutant_kidney", 1 ] ] ]
+    "components": [
+      [
+        [ "kidney", 1 ],
+        [ "human_kidney", 1 ],
+        [ "demihuman_kidney", 1 ],
+        [ "mutant_kidney", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_brain",
     "type": "requirement",
     "//": "Anything resembling brains and other nervous tissue.",
-    "components": [ [ [ "brain", 1 ], [ "human_brain", 1 ], [ "demihuman_brain", 1 ], [ "mutant_brain", 1 ] ] ]
+    "components": [
+      [
+        [ "brain", 1 ],
+        [ "human_brain", 1 ],
+        [ "demihuman_brain", 1 ],
+        [ "mutant_brain", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_stomach",
     "type": "requirement",
     "//": "Anything you might consider a raw stomach.  About 500mL of stomachs.",
-    "components": [ [ [ "meat_stomach_small", 2, "LIST" ], [ "meat_stomach_large", 1, "LIST" ] ] ]
+    "components": [
+      [
+        [ "meat_stomach_small", 2, "LIST" ],
+        [ "meat_stomach_large", 1, "LIST" ]
+      ]
+    ]
   },
   {
     "id": "meat_stomach_cooked",
     "type": "requirement",
     "//": "Anything you might consider a cooked stomach.  About 500mL of stomachs.",
-    "components": [ [ [ "meat_stomach_small", 2, "LIST" ], [ "meat_stomach_large", 1, "LIST" ] ] ]
+    "components": [
+      [
+        [ "meat_stomach_small", 2, "LIST" ],
+        [ "meat_stomach_large", 1, "LIST" ]
+      ]
+    ]
   },
   {
     "id": "meat_stomach_boiled",
@@ -580,13 +718,25 @@
     "id": "meat_stomach_large",
     "type": "requirement",
     "//": "Anything you might consider a small raw stomach.",
-    "components": [ [ [ "stomach_large", 1 ], [ "hstomach_large", 1 ], [ "demihuman_stomach_large", 1 ] ] ]
+    "components": [
+      [
+        [ "stomach_large", 1 ],
+        [ "hstomach_large", 1 ],
+        [ "demihuman_stomach_large", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_stomach_small",
     "type": "requirement",
     "//": "Anything you might consider a small raw stomach.",
-    "components": [ [ [ "stomach", 1 ], [ "hstomach", 1 ], [ "demihuman_stomach", 1 ] ] ]
+    "components": [
+      [
+        [ "stomach", 1 ],
+        [ "hstomach", 1 ],
+        [ "demihuman_stomach", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_cracklins",
@@ -700,19 +850,33 @@
     "id": "human_meat",
     "type": "requirement",
     "//": "Raw meat that non-cannibals would be unhappy eating.",
-    "components": [ [ [ "human_flesh", 1 ], [ "mutant_human_flesh", 1 ] ] ]
+    "components": [
+      [
+        [ "human_flesh", 1 ],
+        [ "mutant_human_flesh", 1 ]
+      ]
+    ]
   },
   {
     "id": "human_meat_cooked",
     "type": "requirement",
     "//": "Cooked meat that non-cannibals would be unhappy eating.",
-    "components": [ [ [ "human_cooked", 1 ], [ "mutant_human_cooked", 1 ] ] ]
+    "components": [
+      [
+        [ "human_cooked", 1 ],
+        [ "mutant_human_cooked", 1 ]
+      ]
+    ]
   },
   {
     "id": "meat_soup_ingredients",
     "type": "requirement",
     "components": [
-      [ [ "broth", 2 ], [ "broth_bone", 2 ], [ "broth_meat", 2 ] ],
+      [
+        [ "broth", 2 ],
+        [ "broth_bone", 2 ],
+        [ "broth_meat", 2 ]
+      ],
       [
         [ "veggy_potatolike", 1, "LIST" ],
         [ "celery", 1 ],
@@ -756,7 +920,11 @@
     "id": "fish_soup_ingredients",
     "type": "requirement",
     "components": [
-      [ [ "broth", 2 ], [ "broth_bone", 2 ], [ "broth_meat", 2 ] ],
+      [
+        [ "broth", 2 ],
+        [ "broth_bone", 2 ],
+        [ "broth_meat", 2 ]
+      ],
       [
         [ "spaghetti_raw", 1 ],
         [ "macaroni_raw", 1 ],
@@ -821,7 +989,10 @@
     "id": "lobster_stew_ingredients",
     "type": "requirement",
     "components": [
-      [ [ "broth", 2 ], [ "broth_bone", 2 ] ],
+      [
+        [ "broth", 2 ],
+        [ "broth_bone", 2 ]
+      ],
       [
         [ "spaghetti_raw", 1 ],
         [ "macaroni_raw", 1 ],
@@ -869,14 +1040,24 @@
         [ "oats", 1 ],
         [ "oatmeal", 1 ]
       ],
-      [ [ "lobster", 2 ], [ "dry_lobster", 2 ], [ "lobster_smoked", 2 ], [ "lobster_canned", 2 ] ]
+      [
+        [ "lobster", 2 ],
+        [ "dry_lobster", 2 ],
+        [ "lobster_smoked", 2 ],
+        [ "lobster_canned", 2 ]
+      ]
     ]
   },
   {
     "id": "woods_soup_ingredients",
     "type": "requirement",
     "components": [
-      [ [ "broth", 2 ], [ "broth_bone", 2 ], [ "broth_meat", 2 ], [ "pine_tea", 2 ] ],
+      [
+        [ "broth", 2 ],
+        [ "broth_bone", 2 ],
+        [ "broth_meat", 2 ],
+        [ "pine_tea", 2 ]
+      ],
       [
         [ "meat_nofish", 1, "LIST" ],
         [ "poultry_cooked_any", 1, "LIST" ],
@@ -939,8 +1120,17 @@
     "id": "woods_soup_ingredients_veggy",
     "type": "requirement",
     "components": [
-      [ [ "broth", 1 ], [ "broth_bone", 1 ], [ "broth_meat", 1 ], [ "pine_tea", 1 ] ],
-      [ [ "powder_eggs", 1 ], [ "eggs_bird", 1, "LIST" ], [ "eggs_reptile", 1, "LIST" ] ],
+      [
+        [ "broth", 1 ],
+        [ "broth_bone", 1 ],
+        [ "broth_meat", 1 ],
+        [ "pine_tea", 1 ]
+      ],
+      [
+        [ "powder_eggs", 1 ],
+        [ "eggs_bird", 1, "LIST" ],
+        [ "eggs_reptile", 1, "LIST" ]
+      ],
       [
         [ "veggy_wild", 1 ],
         [ "veggy", 1 ],
@@ -975,13 +1165,26 @@
     "id": "any_fat",
     "type": "requirement",
     "//": "Any type of raw fat.",
-    "components": [ [ [ "edible_fat", 1, "LIST" ], [ "fat_tainted", 1 ] ] ]
+    "components": [
+      [
+        [ "edible_fat", 1, "LIST" ],
+        [ "fat_tainted", 1 ]
+      ]
+    ]
   },
   {
     "id": "edible_fat",
     "type": "requirement",
     "//": "Any type of edible raw fat.",
-    "components": [ [ [ "fat", 1 ], [ "mutant_fat", 1 ], [ "human_fat", 1 ], [ "mutant_human_fat", 1 ], [ "demihuman_fat", 1 ] ] ]
+    "components": [
+      [
+        [ "fat", 1 ],
+        [ "mutant_fat", 1 ],
+        [ "human_fat", 1 ],
+        [ "mutant_human_fat", 1 ],
+        [ "demihuman_fat", 1 ]
+      ]
+    ]
   },
   {
     "id": "edible_tallow",
@@ -1001,33 +1204,63 @@
     "id": "any_tallow",
     "type": "requirement",
     "//": "Any type of tallow.",
-    "components": [ [ [ "edible_tallow", 1, "LIST" ], [ "tallow_tainted", 1 ] ] ]
+    "components": [
+      [
+        [ "edible_tallow", 1, "LIST" ],
+        [ "tallow_tainted", 1 ]
+      ]
+    ]
   },
   {
     "id": "edible_blood",
     "type": "requirement",
     "//": "Any type of edible blood.",
     "components": [
-      [ [ "animal_blood", 1 ], [ "mutant_blood", 1 ], [ "blood", 1 ], [ "mutant_human_blood", 1 ], [ "demihuman_blood", 1 ] ]
+      [
+        [ "animal_blood", 1 ],
+        [ "mutant_blood", 1 ],
+        [ "blood", 1 ],
+        [ "mutant_human_blood", 1 ],
+        [ "demihuman_blood", 1 ]
+      ]
     ]
   },
   {
     "id": "any_blood",
     "type": "requirement",
     "//": "Any type of blood.",
-    "components": [ [ [ "edible_blood", 1, "LIST" ], [ "blood_tainted", 1 ] ] ]
+    "components": [
+      [
+        [ "edible_blood", 1, "LIST" ],
+        [ "blood_tainted", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_butter_or_oil",
     "type": "requirement",
     "//": "For when a recipe calls for either cooking oil or butter, like many baking recipes do.",
-    "components": [ [ [ "cooking_oil", 1 ], [ "edible_tallow", 1, "LIST" ], [ "raw_butter", 1 ], [ "butter", 1 ], [ "ghee", 1 ] ] ]
+    "components": [
+      [
+        [ "cooking_oil", 1 ],
+        [ "edible_tallow", 1, "LIST" ],
+        [ "raw_butter", 1 ],
+        [ "butter", 1 ],
+        [ "ghee", 1 ]
+      ]
+    ]
   },
   {
     "id": "fry_oil",
     "type": "requirement",
     "//": "For when a recipe calls for deep frying, and the food absorbs some oil. Clarified butter or ghee can be used to deep fry, but butter's smoke point is too low without clarification",
-    "components": [ [ [ "cooking_oil", 1 ], [ "edible_tallow", 1, "LIST" ], [ "ghee", 1 ] ] ]
+    "components": [
+      [
+        [ "cooking_oil", 1 ],
+        [ "edible_tallow", 1, "LIST" ],
+        [ "ghee", 1 ]
+      ]
+    ]
   },
   {
     "id": "seasoning_mild",
@@ -1154,6 +1387,23 @@
     ]
   },
   {
+    "id": "sweet_fruit_like_no_pulp",
+    "type": "requirement",
+    "//": "Similar to sweet_fruit_like, but excludes juice_pulp to prevent recycling loops.",
+    "components": [
+      [
+        [ "sweet_fruit", 1, "LIST" ],
+        [ "lemon", 1 ],
+        [ "apple_canned", 1 ],
+        [ "apple_sugar", 1 ],
+        [ "dry_fruit", 1 ],
+        [ "can_peach", 1 ],
+        [ "rehydrated_fruit", 1 ],
+        [ "rhubarb", 2 ]
+      ]
+    ]
+  },
+  {
     "id": "veggy_green",
     "type": "requirement",
     "//": "anything you would consider a leafy green vegetable",
@@ -1182,17 +1432,35 @@
     "id": "veggy_potatolike",
     "type": "requirement",
     "//": "Any edible tuber that can be used like potato",
-    "components": [ [ [ "potato", 1 ], [ "groundnut_prepared", 5 ] ] ]
+    "components": [
+      [
+        [ "potato", 1 ],
+        [ "groundnut_prepared", 5 ]
+      ]
+    ]
   },
   {
     "id": "veggy_any_corn_uncooked",
     "type": "requirement",
-    "components": [ [ [ "corn", 1 ], [ "corn_kernels", 1 ], [ "rehydrated_corn_kernels", 1 ], [ "can_corn", 1 ] ] ]
+    "components": [
+      [
+        [ "corn", 1 ],
+        [ "corn_kernels", 1 ],
+        [ "rehydrated_corn_kernels", 1 ],
+        [ "can_corn", 1 ]
+      ]
+    ]
   },
   {
     "id": "veggy_any_uncooked",
     "type": "requirement",
-    "components": [ [ [ "rehydrated_veggy", 1 ], [ "veggy_any_corn_uncooked", 1, "LIST" ], [ "veggy_any_fresh_uncooked", 1, "LIST" ] ] ]
+    "components": [
+      [
+        [ "rehydrated_veggy", 1 ],
+        [ "veggy_any_corn_uncooked", 1, "LIST" ],
+        [ "veggy_any_fresh_uncooked", 1, "LIST" ]
+      ]
+    ]
   },
   {
     "id": "veggy_any_fresh_uncooked",
@@ -1258,56 +1526,104 @@
     "id": "any_tomato",
     "type": "requirement",
     "//": "Any form of tomato used in cooking",
-    "components": [ [ [ "tomato", 1 ], [ "tomato_cut", 1 ], [ "can_tomato", 1 ] ] ]
+    "components": [
+      [
+        [ "tomato", 1 ],
+        [ "tomato_cut", 1 ],
+        [ "can_tomato", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_gherkin_cucumber",
     "type": "requirement",
     "//": "Any form of gherkin cucumber used in cooking",
-    "components": [ [ [ "gherkin", 1 ], [ "gherkin_cut", 1 ] ] ]
+    "components": [
+      [
+        [ "gherkin", 1 ],
+        [ "gherkin_cut", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_eggplant",
     "type": "requirement",
     "//": "Any form of eggplant used in cooking",
-    "components": [ [ [ "eggplant", 1 ], [ "eggplant_cut", 2 ] ] ]
+    "components": [
+      [
+        [ "eggplant", 1 ],
+        [ "eggplant_cut", 2 ]
+      ]
+    ]
   },
   {
     "id": "any_zucchini",
     "type": "requirement",
     "//": "Any form of zucchini used in cooking",
-    "components": [ [ [ "zucchini", 1 ], [ "zucchini_cut", 1 ] ] ]
+    "components": [
+      [
+        [ "zucchini", 1 ],
+        [ "zucchini_cut", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_salad_cucumber",
     "type": "requirement",
     "//": "Any form of salad cucumber used in cooking",
-    "components": [ [ [ "cucumber", 1 ], [ "cucumber_cut", 1 ] ] ]
+    "components": [
+      [
+        [ "cucumber", 1 ],
+        [ "cucumber_cut", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_bell_pepper",
     "type": "requirement",
     "//": "Any form of bell pepper used in cooking",
-    "components": [ [ [ "bell_pepper", 1 ], [ "bell_pepper_cut", 1 ] ] ]
+    "components": [
+      [
+        [ "bell_pepper", 1 ],
+        [ "bell_pepper_cut", 1 ]
+      ]
+    ]
   },
   {
     "id": "any_chili_pepper",
     "type": "requirement",
     "//": "Any form of chili pepper used in cooking",
-    "components": [ [ [ "chili_pepper", 1 ], [ "chili_pepper_cut", 1 ], [ "rehydrated_chili", 1 ] ] ]
+    "components": [
+      [
+        [ "chili_pepper", 1 ],
+        [ "chili_pepper_cut", 1 ],
+        [ "rehydrated_chili", 1 ]
+      ]
+    ]
   },
   {
     "id": "acorns_processed_any",
     "type": "requirement",
     "//": "Any acorns processed to remove tannins and are now palatable, either wet or dry",
-    "components": [ [ [ "acorns_cooked", 1 ], [ "acorn_roasted", 1 ], [ "acorns_blanched", 1 ] ] ]
+    "components": [
+      [
+        [ "acorns_cooked", 1 ],
+        [ "acorn_roasted", 1 ],
+        [ "acorns_blanched", 1 ]
+      ]
+    ]
   },
   {
     "id": "mushroom_soup_ingredients",
     "type": "requirement",
     "components": [
       [ [ "broth", 1 ] ],
-      [ [ "mushroom", 1 ], [ "mushroom_cooked", 1 ], [ "dry_mushroom", 1 ], [ "morel_cooked", 1 ] ],
+      [
+        [ "mushroom", 1 ],
+        [ "mushroom_cooked", 1 ],
+        [ "dry_mushroom", 1 ],
+        [ "morel_cooked", 1 ]
+      ],
       [ [ "flour", 1 ] ]
     ]
   },
@@ -1343,7 +1659,12 @@
     "id": "broth_meat_ingredients",
     "type": "requirement",
     "components": [
-      [ [ "meat_nofish", 1, "LIST" ], [ "powder_eggs", 1 ], [ "eggs_bird", 1, "LIST" ], [ "eggs_reptile", 1, "LIST" ] ],
+      [
+        [ "meat_nofish", 1, "LIST" ],
+        [ "powder_eggs", 1 ],
+        [ "eggs_bird", 1, "LIST" ],
+        [ "eggs_reptile", 1, "LIST" ]
+      ],
       [
         [ "hot_sauce", 1 ],
         [ "seasoning_italian", 4 ],
@@ -1397,7 +1718,14 @@
     "id": "wash_liquor",
     "type": "requirement",
     "//": "Wash liquor - needs to be concentrated",
-    "components": [ [ [ "wash_vodka", 1 ], [ "wash_whiskey", 1 ], [ "wash_rum", 1 ], [ "wash_moonshine", 1 ] ] ]
+    "components": [
+      [
+        [ "wash_vodka", 1 ],
+        [ "wash_whiskey", 1 ],
+        [ "wash_rum", 1 ],
+        [ "wash_moonshine", 1 ]
+      ]
+    ]
   },
   {
     "id": "weak_liquor_unmixed",
@@ -1429,7 +1757,12 @@
     "id": "weak_liquor",
     "type": "requirement",
     "//": "Weak liquor - necessarily comestible and low proof, not necessarily high quality. 250ml",
-    "components": [ [ [ "weak_liquor_unmixed", 1, "LIST" ], [ "mixed_alcohol_weak", 1 ] ] ]
+    "components": [
+      [
+        [ "weak_liquor_unmixed", 1, "LIST" ],
+        [ "mixed_alcohol_weak", 1 ]
+      ]
+    ]
   },
   {
     "id": "soda_pop",
@@ -1452,7 +1785,13 @@
     "id": "soda_pop_diet",
     "type": "requirement",
     "//": "Group of diet sodas, do not add alcohol, non-diet soda, or energy drinks/things with stim",
-    "components": [ [ [ "zerocola", 1 ], [ "zeroorange", 1 ], [ "zerotropical", 1 ] ] ]
+    "components": [
+      [
+        [ "zerocola", 1 ],
+        [ "zeroorange", 1 ],
+        [ "zerotropical", 1 ]
+      ]
+    ]
   },
   {
     "id": "sweet_juice",
@@ -1475,24 +1814,46 @@
     "id": "small_cans",
     "type": "requirement",
     "//": "Small can, 250ml.",
-    "components": [ [ [ "canister_empty", 1 ], [ "can_drink", 1 ], [ "can_food", 1 ] ] ]
+    "components": [
+      [
+        [ "canister_empty", 1 ],
+        [ "can_drink", 1 ],
+        [ "can_food", 1 ]
+      ]
+    ]
   },
   {
     "id": "flour_any",
     "type": "requirement",
     "//": "Flour, irrespective of whether it's wheat-free or wheat-full.",
-    "components": [ [ [ "flour", 1 ], [ "flour_wheat_free", 1 ], [ "bread_flour", 1 ] ] ]
+    "components": [
+      [
+        [ "flour", 1 ],
+        [ "flour_wheat_free", 1 ],
+        [ "bread_flour", 1 ]
+      ]
+    ]
   },
   {
     "id": "tortilla_any",
     "type": "requirement",
-    "components": [ [ [ "tortilla_corn", 1 ], [ "tortilla_flour", 1 ] ] ]
+    "components": [
+      [
+        [ "tortilla_corn", 1 ],
+        [ "tortilla_flour", 1 ]
+      ]
+    ]
   },
   {
     "id": "poultry_raw_any",
     "type": "requirement",
     "//": "Any bird meat, 1 chunk or 5 scraps",
-    "components": [ [ [ "poultry", 1 ], [ "poultry_scrap", 5 ] ] ]
+    "components": [
+      [
+        [ "poultry", 1 ],
+        [ "poultry_scrap", 5 ]
+      ]
+    ]
   },
   {
     "id": "poultry_cooked_any",
